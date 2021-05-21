@@ -1,7 +1,6 @@
 - Event reel
 - Event listing summary
-- Message reel
-- Message
-- Event page post reel
+- Messenger
+- Messages
 - Event verbose listing
-- Event attendee post
+- Event attendee posts/comments
