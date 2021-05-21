@@ -13,7 +13,7 @@
     - Notify recipients
 
   - `GET:/api/messages/::requireAuth`
-    - Get all messages where sender or recipient === loggedIn user:id
+    - Get all messages where sender or recipient === loggedInIser[id]
 
   - `GET:/api/messages/:id/::requireAuth`
     - Display message content. Destroy if exists notifications[messageId]
