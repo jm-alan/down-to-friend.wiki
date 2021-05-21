@@ -15,5 +15,5 @@
 ![](https://github.com/jm-alan/down-to-friend/blob/Deploy/wfne.png)
 
 # Messenger:
-![](https://raw.githubusercontent.com/jm-alan/down-to-friend/Deploy/wfhp.png)
+![](https://raw.githubusercontent.com/jm-alan/down-to-friend/Deploy/wfmgp.png)
 
