@@ -1,0 +1,7 @@
+- Event reel
+- Event listing summary
+- Message reel
+- Message
+- Event page post reel
+- Event verbose listing
+- Event attendee post
